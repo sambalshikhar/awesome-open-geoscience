@@ -81,10 +81,13 @@ Awesome software projects sub-categorized by focus.
 - [dlisio](https://github.com/equinor/dlisio) – ![Python](media/icon/python.png) Parser for dlis and lis well log files.
 - [lasio](https://github.com/kinverarity1/lasio) – ![Python](media/icon/python.png) Reading and writing well data using Log ASCII Standard (LAS) files.
 - [OpenGeoPlotter](https://github.com/bsomps/OpenGeoPlotter) – ![Python](media/icon/python.png) Create strip logs, drill sections, other plots.
+- [PetroHarness](https://github.com/sambalshikhar/PetroHarness) – ![Python](media/icon/python.png) LLM agent harness for auditable formation evaluation from LAS files, with calculations done in Petrophys.
 - [Petrophys](https://github.com/sambalshikhar/petrophys) – ![Python](media/icon/python.png) Traceable petrophysical interpretation from well logs and core, with an MCP server for LLM agents.
 - [PetroPy](https://github.com/toddheitmann/PetroPy) – ![Python](media/icon/python.png) – Petrophysics package for conventional and unconventional formation evaluation and includes basic well log visualization via matplotlib.
 - [Striplog](https://github.com/agile-geoscience/striplog) – ![Python](media/icon/python.png) Display lithological and stratigraphic logs for wells and outcrop.
 - [Wellioviz](https://github.com/JustinGOSSES/wellioviz) – ![JavaScript](media/icon/javascript.png) – Visualizes well logs using d3.js. Companion to Wellio.js.
+- [WellLogBench](https://github.com/sambalshikhar/WelllLogBench) – ![Python](media/icon/python.png) Benchmark of 1,075 expert-reviewed well-log interpretation questions from 40 public wells, with evaluation code.
+- [WellLogLLM](https://huggingface.co/EnergyAI-MBZUAI/WellLogLLM-3.7B) – ![Python](media/icon/python.png) Open-weight 3.7B language model post-trained for well-log interpretation.
 - [Wellpathpy](https://github.com/Zabamund/wellpathpy) – ![Python](media/icon/python.png) – Light package to load well deviations.
 - [Welly](https://github.com/agile-geoscience/welly) – ![Python](media/icon/python.png) Analyzing and processing well log data.
 ### Simulation and Modelling
